@@ -1,0 +1,301 @@
+[
+  {
+    "plugin": "egm@egm",
+    "version": "0.2.0",
+    "enabled": true,
+    "skills": [
+      "egm",
+      "egm-bootstrap",
+      "egm-brainstorm",
+      "egm-draft",
+      "egm-drift-report",
+      "egm-lite",
+      "egm-resolve",
+      "egm-review",
+      "egm-review-loop"
+    ]
+  },
+  {
+    "plugin": "instagram-skills@instagram-skills",
+    "version": "1.0.37",
+    "enabled": true,
+    "skills": [
+      "ig-audience-insights",
+      "ig-caption-writer",
+      "ig-carousel-planner",
+      "ig-content-planner",
+      "ig-hashtag-strategist",
+      "ig-hook-extractor",
+      "ig-humanizer",
+      "ig-profile-optimizer",
+      "ig-repurposer"
+    ]
+  },
+  {
+    "plugin": "makeathing@makeathing",
+    "version": "0.3.0",
+    "enabled": true,
+    "skills": [
+      "makeathing"
+    ]
+  },
+  {
+    "plugin": "browser@openai-bundled",
+    "version": "26.1218.102019",
+    "enabled": true,
+    "skills": []
+  },
+  {
+    "plugin": "chrome@openai-bundled",
+    "version": "26.1218.102019",
+    "enabled": true,
+    "skills": []
+  },
+  {
+    "plugin": "codex-app-tools@openai-bundled",
+    "version": "26.1218.102019",
+    "enabled": true,
+    "skills": []
+  },
+  {
+    "plugin": "computer-use@openai-bundled",
+    "version": "26.1218.102019",
+    "enabled": true,
+    "skills": [
+      "computer-use"
+    ]
+  },
+  {
+    "plugin": "plan@openai-bundled",
+    "version": "0.45.2",
+    "enabled": true,
+    "skills": [
+      "plan"
+    ]
+  },
+  {
+    "plugin": "unified-computer-use@openai-bundled",
+    "version": "26.1218.102019",
+    "enabled": true,
+    "skills": []
+  },
+  {
+    "plugin": "visualize@openai-bundled",
+    "version": "1.1.1",
+    "enabled": true,
+    "skills": [
+      "visualize"
+    ]
+  },
+  {
+    "plugin": "google-calendar@openai-curated",
+    "version": "9eb71b6f",
+    "enabled": true,
+    "skills": []
+  },
+  {
+    "plugin": "slack@openai-curated",
+    "version": "9eb71b6f",
+    "enabled": true,
+    "skills": []
+  },
+  {
+    "plugin": "audiogen@openai-curated",
+    "version": "1.0.25",
+    "enabled": null,
+    "skills": [
+      "generate-audio"
+    ]
+  },
+  {
+    "plugin": "canva@openai-curated",
+    "version": "17.0.8",
+    "enabled": null,
+    "skills": [
+      "canva-apply-brand",
+      "canva-instagram-post",
+      "canva-social-media-campaign",
+      "canva-thumbnail-maker"
+    ]
+  },
+  {
+    "plugin": "cloud-environment@openai-curated",
+    "version": "0.2.25",
+    "enabled": null,
+    "skills": [
+      "cloud-desktop",
+      "iphone-ipad-apps-and-games",
+      "cloud-environment-runtime"
+    ]
+  },
+  {
+    "plugin": "figma@openai-curated",
+    "version": "28.0.0",
+    "enabled": null,
+    "skills": [
+      "figma-3d-transforms",
+      "figma-add-prototyping",
+      "figma-code-connect",
+      "figma-code-workflows",
+      "figma-create-new-file",
+      "figma-design-to-code",
+      "figma-generate-design",
+      "figma-generate-diagram",
+      "figma-generate-library",
+      "figma-generative-plugins",
+      "figma-implement-motion",
+      "figma-shaders",
+      "figma-spec",
+      "figma-swiftui",
+      "figma-use",
+      "figma-use-figjam",
+      "figma-use-motion",
+      "figma-use-slides",
+      "figma-weave-workflows"
+    ]
+  },
+  {
+    "plugin": "github@openai-curated",
+    "version": "0.1.13-77c10e110b37",
+    "enabled": null,
+    "skills": []
+  },
+  {
+    "plugin": "openai-templates@openai-curated",
+    "version": "0.1.1",
+    "enabled": null,
+    "skills": [
+      "artifact-template-analytics-dashboard",
+      "artifact-template-business-review",
+      "artifact-template-design-report",
+      "artifact-template-experiment-analysis",
+      "artifact-template-financial-budget",
+      "artifact-template-investment-committee-memo",
+      "artifact-template-legal-memorandum",
+      "artifact-template-market-trends-report",
+      "artifact-template-minimal-letterhead",
+      "artifact-template-operating-calendar",
+      "artifact-template-operating-review",
+      "artifact-template-project-kickoff",
+      "artifact-template-project-tracker",
+      "artifact-template-sales-pipeline",
+      "artifact-template-simple-dark-mode",
+      "artifact-template-simple-light-mode",
+      "artifact-template-strategy-memorandum",
+      "artifact-template-system-design",
+      "artifact-template-team-alignment",
+      "artifact-template-three-statement-forecast"
+    ]
+  },
+  {
+    "plugin": "pages@openai-curated",
+    "version": "0.1.50",
+    "enabled": null,
+    "skills": [
+      "maintain-space",
+      "manage-schedules",
+      "organize-space",
+      "page-comments",
+      "write-page"
+    ]
+  },
+  {
+    "plugin": "plugin-management@openai-curated",
+    "version": "0.1.2-proactive.1",
+    "enabled": null,
+    "skills": [
+      "plugin-management"
+    ]
+  },
+  {
+    "plugin": "semrush@openai-curated",
+    "version": "3.1.0",
+    "enabled": null,
+    "skills": [
+      "backlink-audit",
+      "competitor-gap",
+      "content-brief",
+      "internal-link-audit",
+      "keyword-research",
+      "schema-markup",
+      "serp-analysis",
+      "technical-seo-audit"
+    ]
+  },
+  {
+    "plugin": "sites@openai-curated",
+    "version": "1.1.7",
+    "enabled": null,
+    "skills": [
+      "sites",
+      "sites-remix"
+    ]
+  },
+  {
+    "plugin": "video-tool@openai-curated",
+    "version": "0.3.6",
+    "enabled": null,
+    "skills": [
+      "video-understanding"
+    ]
+  },
+  {
+    "plugin": "visualize@openai-curated",
+    "version": "1.1.1",
+    "enabled": null,
+    "skills": [
+      "visualize"
+    ]
+  },
+  {
+    "plugin": "work-pets@openai-curated",
+    "version": "0.1.10",
+    "enabled": null,
+    "skills": [
+      "create-pet",
+      "pets",
+      "update-pet"
+    ]
+  },
+  {
+    "plugin": "documents@openai-primary-runtime",
+    "version": "26.1221.11919",
+    "enabled": true,
+    "skills": [
+      "documents"
+    ]
+  },
+  {
+    "plugin": "pdf@openai-primary-runtime",
+    "version": "26.1221.11919",
+    "enabled": true,
+    "skills": [
+      "pdf"
+    ]
+  },
+  {
+    "plugin": "presentations@openai-primary-runtime",
+    "version": "26.1221.11919",
+    "enabled": true,
+    "skills": [
+      "Presentations"
+    ]
+  },
+  {
+    "plugin": "spreadsheets@openai-primary-runtime",
+    "version": "26.1221.11919",
+    "enabled": true,
+    "skills": [
+      "excel-live-control",
+      "Spreadsheets"
+    ]
+  },
+  {
+    "plugin": "template-creator@openai-primary-runtime",
+    "version": "26.1221.11919",
+    "enabled": true,
+    "skills": [
+      "template-creator"
+    ]
+  }
+]

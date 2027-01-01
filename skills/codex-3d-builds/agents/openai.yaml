@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 3D Builds"
+  short_description: "Modelagem paramétrica e impressão 3D em milímetros"
+  default_prompt: "Use $codex-3d-builds para criar e validar uma peça para impressão 3D."

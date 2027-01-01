@@ -1,0 +1,32 @@
+{
+  "figma-implement-design": [
+    "openai/skills",
+    "49f948faa9258a0c61caceaf225e179651397431",
+    "skills/.curated/figma-implement-design"
+  ],
+  "integrate-whatsapp": [
+    "gokapso/agent-skills",
+    "b0fe492a2c5c61016da8fbe67e3758d80043ea5c",
+    "skills/integrate-whatsapp"
+  ],
+  "integrate-whatsapp-calling": [
+    "gokapso/agent-skills",
+    "b0fe492a2c5c61016da8fbe67e3758d80043ea5c",
+    "skills/integrate-whatsapp-calling"
+  ],
+  "observe-whatsapp": [
+    "gokapso/agent-skills",
+    "b0fe492a2c5c61016da8fbe67e3758d80043ea5c",
+    "skills/observe-whatsapp"
+  ],
+  "automate-whatsapp": [
+    "gokapso/agent-skills",
+    "b0fe492a2c5c61016da8fbe67e3758d80043ea5c",
+    "skills/automate-whatsapp"
+  ],
+  "taste-skill": [
+    "leonxlnx/taste-skill",
+    "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
+    "skills/taste-skill"
+  ]
+}

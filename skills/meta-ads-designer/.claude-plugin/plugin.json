@@ -1,0 +1,9 @@
+{
+  "name": "meta-ads-designer",
+  "description": "Design, generate and audit agency-grade Meta/social ads with precision typography, 3D lettering, floating depth, studio graphic effects and exact product or presenter likeness fidelity.",
+  "version": "6.8.0",
+  "author": { "name": "AI Evolution Labs", "url": "https://github.com/aievolutionpl" },
+  "homepage": "https://github.com/aievolutionpl/meta-ads-designer",
+  "license": "MIT",
+  "keywords": ["design", "advertising", "meta-ads", "3d-typography", "graphic-design", "image-generation", "marketing"]
+}
